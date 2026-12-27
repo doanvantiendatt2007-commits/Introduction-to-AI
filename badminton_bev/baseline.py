@@ -1,10 +1,3 @@
-\
-\
-\
-\
-\
-
-
 from dataclasses import dataclass
 from typing import Dict, Optional, Tuple
 import cv2

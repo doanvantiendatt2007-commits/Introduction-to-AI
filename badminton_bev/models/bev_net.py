@@ -1,11 +1,3 @@
-\
-\
-\
-\
-\
-\
-
-
 import torch
 import torch.nn as nn
 import torchvision.models as models
@@ -118,15 +110,6 @@ class BadmintonBEVNetV1(nn.Module):
 
 
 class BadmintonBEVNetV2(nn.Module):
-\
-\
-\
-\
-\
-\
-\
-\
-\
 
 
     def __init__(

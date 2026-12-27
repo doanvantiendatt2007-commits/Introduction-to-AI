@@ -5,10 +5,6 @@ import torch.nn.functional as F
 
 
 def soft_argmax_2d(logits: torch.Tensor) -> torch.Tensor:
-\
-\
-\
-\
 
     b, c, h, w = logits.shape
     probs = F.softmax(logits.reshape(b, c, -1), dim=-1).reshape(b, c, h, w)
@@ -22,12 +18,6 @@ def soft_argmax_2d(logits: torch.Tensor) -> torch.Tensor:
 
 
 class BEVHeatmapLoss(nn.Module):
-\
-\
-\
-\
-\
-\
 
 
     def __init__(

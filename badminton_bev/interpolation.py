@@ -13,16 +13,6 @@ def interpolate_train_match(
     max_speed_mps: float = 8.0,
     interp_loss_weight: float = 0.5,
 ) -> MatchAnnotationFile:
-\
-\
-\
-\
-\
-\
-\
-\
-\
-\
 
     if match.split != "train":
         raise ValueError(

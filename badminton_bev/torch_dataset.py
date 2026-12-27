@@ -160,9 +160,6 @@ class BadmintonBEVDatasetV1(Dataset):
 
 
 class BadmintonBEVDatasetV2(BadmintonBEVDatasetV1):
-\
-\
-\
 
 
     def __init__(

@@ -1,9 +1,3 @@
-\
-\
-\
-\
-
-
 from dataclasses import dataclass
 from typing import Tuple
 
@@ -51,13 +45,6 @@ class CourtBEVConfig:
 
     @property
     def court_corners_m(self) -> Tuple[Tuple[float, float], ...]:
-\
-\
-\
-\
-\
-\
-\
 
         x0 = self.margin_x_m
         x1 = self.margin_x_m + self.court_width_doubles_m

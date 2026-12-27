@@ -1,13 +1,3 @@
-\
-\
-\
-\
-\
-\
-\
-\
-
-
 from dataclasses import dataclass
 from typing import Dict, List, Optional, Tuple
 import numpy as np
@@ -64,14 +54,6 @@ def evaluate_predictions(
     fps: float,
     pck_threshold_m: float = DEFAULT_CONFIG.pck_threshold_m,
 ) -> EvaluationReport:
-\
-\
-\
-\
-\
-\
-\
-\
 
 
     records_by_action: Dict[str, List[Tuple[bool, Optional[float]]]] = {

@@ -8,11 +8,6 @@ from .config import CourtBEVConfig, DEFAULT_CONFIG
 def px_to_meter(
     x_px: float, y_px: float, cfg: CourtBEVConfig = DEFAULT_CONFIG
 ) -> Tuple[float, float]:
-\
-\
-\
-\
-\
 
     x_m = (float(x_px) + 0.5) * cfg.meters_per_pixel
     y_m = (float(y_px) + 0.5) * cfg.meters_per_pixel
@@ -22,11 +17,6 @@ def px_to_meter(
 def meter_to_px(
     x_m: float, y_m: float, cfg: CourtBEVConfig = DEFAULT_CONFIG
 ) -> Tuple[float, float]:
-\
-\
-\
-\
-\
 
     x_px = (float(x_m) / cfg.meters_per_pixel) - 0.5
     y_px = (float(y_m) / cfg.meters_per_pixel) - 0.5
@@ -44,16 +34,6 @@ def compute_homography_from_court_corners(
     image_corners_px: Iterable[Tuple[float, float]],
     cfg: CourtBEVConfig = DEFAULT_CONFIG,
 ) -> np.ndarray:
-\
-\
-\
-\
-\
-\
-\
-\
-\
-\
 
     src = np.asarray(list(image_corners_px), dtype=np.float64)
     if src.shape != (4, 2):
@@ -111,10 +91,6 @@ def draw_court_overlay_on_image(
 def draw_bev_court_canvas(
     scale: int = 4, cfg: CourtBEVConfig = DEFAULT_CONFIG
 ) -> np.ndarray:
-\
-\
-\
-\
 
     h = cfg.bev_height_px * scale
     w = cfg.bev_width_px * scale
