@@ -31,11 +31,13 @@ class BadmintonBEVDatasetV1(Dataset):
         json_paths: List[str | Path],
         cache_dir: str | Path = "data/frames_cache",
         augment: bool = False,
+        camera_shift_aug: bool = False,
         manual_only: bool = False,
         cfg: CourtBEVConfig = DEFAULT_CONFIG,
     ) -> None:
         self.cache_dir = Path(cache_dir)
         self.augment = augment
+        self.camera_shift_aug = camera_shift_aug
         self.cfg = cfg
         self.items: List[SampleItem] = []
         self.match_counts: Dict[str, int] = {}
@@ -71,12 +73,19 @@ class BadmintonBEVDatasetV1(Dataset):
     def __len__(self) -> int:
         return len(self.items)
 
-    def get_balanced_sample_weights(self) -> List[float]:
-
+    def get_balanced_sample_weights(self, rare_action_boost: float = 1.0) -> List[float]:
         weights = []
         for it in self.items:
             n_m = max(1, self.match_counts[it.match_id])
-            weights.append(1.0 / float(n_m))
+            w = 1.0 / float(n_m)
+            if rare_action_boost > 1.0:
+                has_rare = any(
+                    p is not None and p.action_tag in ("jump", "occluded")
+                    for p in (it.frame_ann.near, it.frame_ann.far)
+                )
+                if has_rare:
+                    w *= rare_action_boost
+            weights.append(w)
         return weights
 
     def __getitem__(self, idx: int) -> dict:
@@ -156,7 +165,35 @@ class BadmintonBEVDatasetV1(Dataset):
             gray = cv2.cvtColor(img_rgb, cv2.COLOR_RGB2GRAY)
             img_rgb = cv2.cvtColor(gray, cv2.COLOR_GRAY2RGB)
 
+        if self.camera_shift_aug and np.random.rand() < 0.85:
+            img_rgb = self._apply_camera_geometry_jitter(img_rgb)
+
         return img_rgb, coords_m
+
+    def _apply_camera_geometry_jitter(self, img_rgb: np.ndarray) -> np.ndarray:
+        h, w = img_rgb.shape[:2]
+        scale = float(np.random.uniform(0.84, 1.16))
+        angle = float(np.random.uniform(-2.5, 2.5))
+        tx = float(np.random.uniform(-0.06, 0.06)) * w
+        ty = float(np.random.uniform(-0.16, 0.16)) * h
+
+        M = cv2.getRotationMatrix2D((w / 2.0, h / 2.0), angle, scale)
+        M[0, 2] += tx
+        M[1, 2] += ty
+        warped = cv2.warpAffine(
+            img_rgb, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(18, 18, 18)
+        )
+
+        if np.random.rand() < 0.5:
+            margin = 0.045
+            src = np.array([[0, 0], [w - 1, 0], [w - 1, h - 1], [0, h - 1]], dtype=np.float32)
+            jitter = np.random.uniform(-margin, margin, size=(4, 2)).astype(np.float32)
+            dst = src + jitter * np.array([w, h], dtype=np.float32)
+            P = cv2.getPerspectiveTransform(src, dst)
+            warped = cv2.warpPerspective(
+                warped, P, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(18, 18, 18)
+            )
+        return warped
 
 
 class BadmintonBEVDatasetV2(BadmintonBEVDatasetV1):

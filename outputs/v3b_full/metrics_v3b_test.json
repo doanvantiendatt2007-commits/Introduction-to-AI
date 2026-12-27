@@ -1,0 +1,42 @@
+{
+  "model_name": "V3b (CoordConv + CrossAttn + CamAug)",
+  "best_epoch": 14,
+  "val_best_th": 0.1,
+  "val_mpe_cm": 56.52146512403648,
+  "val_pck_05m_pct": 63.402061855670105,
+  "fps": 25.46810720619581,
+  "overall": {
+    "n_valid": 300,
+    "n_detected": 293,
+    "n_missed": 7,
+    "missing_rate_pct": 2.3333333333333335,
+    "mpe_cm": 65.1849146699054,
+    "pck_05m_pct": 47.0
+  },
+  "by_action": {
+    "normal": {
+      "n_valid": 288,
+      "n_detected": 281,
+      "n_missed": 7,
+      "missing_rate_pct": 2.4305555555555554,
+      "mpe_cm": 63.66011352343076,
+      "pck_05m_pct": 48.263888888888886
+    },
+    "jump": {
+      "n_valid": 12,
+      "n_detected": 12,
+      "n_missed": 0,
+      "missing_rate_pct": 0.0,
+      "mpe_cm": 100.89067484985341,
+      "pck_05m_pct": 16.666666666666668
+    },
+    "occluded": {
+      "n_valid": 0,
+      "n_detected": 0,
+      "n_missed": 0,
+      "missing_rate_pct": 0.0,
+      "mpe_cm": null,
+      "pck_05m_pct": 0.0
+    }
+  }
+}
