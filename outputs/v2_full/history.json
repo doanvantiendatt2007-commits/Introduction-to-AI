@@ -1,0 +1,114 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 22.415715293884276,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 2,
+    "train_loss": 12.270103950500488,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 3,
+    "train_loss": 9.922886352539063,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 4,
+    "train_loss": 7.923176956176758,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 5,
+    "train_loss": 7.120464267730713,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 6,
+    "train_loss": 6.6628208923339844,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 7,
+    "train_loss": 6.583672199249268,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 8,
+    "train_loss": 6.502328796386719,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 9,
+    "train_loss": 6.1837833213806155,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 10,
+    "train_loss": 6.08985050201416,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 11,
+    "train_loss": 6.048024387359619,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 12,
+    "train_loss": 6.153731880187988,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 13,
+    "train_loss": 5.527801380157471,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 14,
+    "train_loss": 5.704946613311767,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 15,
+    "train_loss": 5.509040946960449,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  },
+  {
+    "epoch": 16,
+    "train_loss": 5.403169937133789,
+    "val_mpe_cm": null,
+    "val_pck_05m_pct": 0.0,
+    "val_missing_rate_pct": 100.0
+  }
+]
