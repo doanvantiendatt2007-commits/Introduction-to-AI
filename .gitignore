@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+data/raw/
+data/frames_cache/
+data/processed/
+outputs/**/*.pt
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
