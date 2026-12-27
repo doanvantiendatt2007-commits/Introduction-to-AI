@@ -257,13 +257,17 @@ def run_full_training(args, device: torch.device) -> None:
         f"Val={len(val_ds)} | Test={len(test_ds)}"
     )
 
-    sample_weights = train_ds.get_balanced_sample_weights(rare_action_boost=4.0)
+    sample_weights = train_ds.get_balanced_sample_weights(rare_action_boost=args.rare_boost)
     sampler = WeightedRandomSampler(
         sample_weights, num_samples=args.steps_per_epoch * args.batch_size, replacement=True
     )
     train_loader = DataLoader(train_ds, batch_size=args.batch_size, sampler=sampler, num_workers=0)
 
     model = build_v3_model(args.variant, pretrained=not args.no_pretrained, dropout=0.15).to(device)
+    if args.resume:
+        ckpt_init = torch.load(args.resume, map_location=device, weights_only=False)
+        model.load_state_dict(ckpt_init["model_state"])
+        print(f"[RESUME] Loaded weights from {args.resume} (epoch={ckpt_init.get('epoch')})")
     n_params = sum(p.numel() for p in model.parameters()) / 1e6
     criterion = BEVHeatmapLoss(coord_weight=0.25)
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=1e-4)
@@ -276,11 +280,12 @@ def run_full_training(args, device: torch.device) -> None:
     patience_counter = 0
     history = []
 
-    label_title = (
+    default_title = (
         "V3a (CoordConv + MLP + CamAug)"
         if args.variant == "v3a"
         else "V3b (CoordConv + CrossAttn + CamAug)"
     )
+    label_title = args.run_label if args.run_label else default_title
     print(f"=== TRAIN {label_title} ({n_params:.2f}M params, {args.epochs} epochs x {args.steps_per_epoch} steps, device={device}) ===")
 
     for epoch in range(1, args.epochs + 1):
@@ -446,6 +451,9 @@ def main() -> None:
     parser.add_argument("--lr", type=float, default=5e-4)
     parser.add_argument("--patience", type=int, default=8)
     parser.add_argument("--no-pretrained", action="store_true")
+    parser.add_argument("--resume", default="", help="Path to checkpoint to fine-tune from.")
+    parser.add_argument("--rare-boost", type=float, default=4.0)
+    parser.add_argument("--run-label", default="")
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
 

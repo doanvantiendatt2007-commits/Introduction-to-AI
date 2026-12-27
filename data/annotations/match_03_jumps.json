@@ -1,0 +1,7041 @@
+{
+  "match_id": "match_03_jumps",
+  "video_path": "E:\\AI-project\\data\\raw\\match_03_jumps\\part_2_jump.mp4",
+  "split": "train",
+  "fps": 30.0,
+  "width": 1280,
+  "height": 720,
+  "court_corners_px": [
+    [
+      386.0,
+      343.0
+    ],
+    [
+      897.0,
+      342.0
+    ],
+    [
+      1047.0,
+      678.0
+    ],
+    [
+      235.0,
+      680.0
+    ]
+  ],
+  "homography_img_to_m": [
+    [
+      0.029920834168157828,
+      0.017570129080966664,
+      -15.195460142672083
+    ],
+    [
+      0.0003164412444510824,
+      0.16420416810904337,
+      -53.186600315832166
+    ],
+    [
+      4.813313255951837e-06,
+      0.004384750986371766,
+      1.0
+    ]
+  ],
+  "frames": [
+    {
+      "frame_idx": 0,
+      "timestamp_sec": 0.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          625.0,
+          544.0
+        ],
+        "bev_m": [
+          3.8553734505518453,
+          10.724583131163993
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          685.0,
+          393.0
+        ],
+        "bev_m": [
+          4.476564435575444,
+          4.240741591667764
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5,
+      "timestamp_sec": 0.16666666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          627.0,
+          544.0
+        ],
+        "bev_m": [
+          3.873023646003572,
+          10.724739444777912
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          687.0,
+          394.0
+        ],
+        "bev_m": [
+          4.497707689353662,
+          4.294277680052897
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 10,
+      "timestamp_sec": 0.3333333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          628.0,
+          540.0
+        ],
+        "bev_m": [
+          3.881197002019636,
+          10.585765838453243
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          684.0,
+          390.0
+        ],
+        "bev_m": [
+          4.467821053638679,
+          4.079639809491109
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 15,
+      "timestamp_sec": 0.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          625.0,
+          544.0
+        ],
+        "bev_m": [
+          3.8553734505518453,
+          10.724583131163993
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          687.0,
+          390.0
+        ],
+        "bev_m": [
+          4.500878959570625,
+          4.079967968711173
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 20,
+      "timestamp_sec": 0.6666666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          621.0,
+          544.0
+        ],
+        "bev_m": [
+          3.8200727587680174,
+          10.724270501271496
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          692.0,
+          391.0
+        ],
+        "bev_m": [
+          4.555089150231557,
+          4.134350283739226
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 25,
+      "timestamp_sec": 0.8333333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          619.0,
+          545.0
+        ],
+        "bev_m": [
+          3.802686789974911,
+          10.758653837177276
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          680.0,
+          389.0
+        ],
+        "bev_m": [
+          4.424417688711736,
+          4.025189316880145
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 30,
+      "timestamp_sec": 1.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          615.0,
+          543.0
+        ],
+        "bev_m": [
+          3.766810011721296,
+          10.68917178464567
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          678.0,
+          390.0
+        ],
+        "bev_m": [
+          4.401704186193829,
+          4.078983480572439
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 35,
+      "timestamp_sec": 1.1666666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          623.0,
+          550.0
+        ],
+        "bev_m": [
+          3.839028138359595,
+          10.930330566927058
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          709.0,
+          399.0
+        ],
+        "bev_m": [
+          4.732739631438789,
+          4.560678053645798
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 40,
+      "timestamp_sec": 1.3333333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          673.0,
+          545.0
+        ],
+        "bev_m": [
+          4.278599142594868,
+          10.762865965118806
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          714.0,
+          410.0
+        ],
+        "bev_m": [
+          4.773611967052947,
+          5.127490564435873
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 45,
+      "timestamp_sec": 1.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          703.0,
+          560.0
+        ],
+        "bev_m": [
+          4.532773710098021,
+          11.27260683271119
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          714.0,
+          409.0
+        ],
+        "bev_m": [
+          4.7748136871864775,
+          5.076817864943854
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 50,
+      "timestamp_sec": 1.6666666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          700.0,
+          555.0
+        ],
+        "bev_m": [
+          4.510028755102598,
+          11.105401357974358
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          697.0,
+          400.0
+        ],
+        "bev_m": [
+          4.601464733814659,
+          4.611697217732336
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 55,
+      "timestamp_sec": 1.8333333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          671.0,
+          537.0
+        ],
+        "bev_m": [
+          4.263626194849857,
+          10.483929971298734
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          691.0,
+          401.0
+        ],
+        "bev_m": [
+          4.535561804815774,
+          4.663195258010709
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 60,
+      "timestamp_sec": 2.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          643.0,
+          528.0
+        ],
+        "bev_m": [
+          4.01437219949715,
+          10.161000046159481
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          684.0,
+          403.0
+        ],
+        "bev_m": [
+          4.458341375309573,
+          4.766235227441395
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 65,
+      "timestamp_sec": 2.1666666666666665,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          633.0,
+          522.0
+        ],
+        "bev_m": [
+          3.923596370492019,
+          9.942104426402839
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          684.0,
+          403.0
+        ],
+        "bev_m": [
+          4.458341375309573,
+          4.766235227441395
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 70,
+      "timestamp_sec": 2.3333333333333335,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          629.0,
+          520.0
+        ],
+        "bev_m": [
+          3.886941947278806,
+          9.86830359178074
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          674.0,
+          406.0
+        ],
+        "bev_m": [
+          4.348790575397348,
+          4.919635062315479
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 75,
+      "timestamp_sec": 2.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          630.0,
+          515.0
+        ],
+        "bev_m": [
+          3.8953032918003583,
+          9.682971353941898
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          674.0,
+          412.0
+        ],
+        "bev_m": [
+          4.345591226324561,
+          5.224214912342501
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 80,
+      "timestamp_sec": 2.6666666666666665,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          659.0,
+          546.0
+        ],
+        "bev_m": [
+          4.155030281149367,
+          10.796218502369815
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          537.0,
+          384.0
+        ],
+        "bev_m": [
+          2.8361965379998786,
+          3.7365969351042247
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 85,
+      "timestamp_sec": 2.8333333333333335,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          665.0,
+          543.0
+        ],
+        "bev_m": [
+          4.20861907413673,
+          10.693086995426835
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          538.0,
+          392.0
+        ],
+        "bev_m": [
+          2.8622786204256307,
+          4.171246097382859
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 90,
+      "timestamp_sec": 3.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          647.0,
+          539.0
+        ],
+        "bev_m": [
+          4.0497963483313155,
+          10.552275832689732
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          542.0,
+          391.0
+        ],
+        "bev_m": [
+          2.904459893535601,
+          4.1179791252005105
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 95,
+      "timestamp_sec": 3.1666666666666665,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          659.0,
+          538.0
+        ],
+        "bev_m": [
+          4.156573675868288,
+          10.51814688134659
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          536.0,
+          389.0
+        ],
+        "bev_m": [
+          2.8346322000996036,
+          4.0093940091684335
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 100,
+      "timestamp_sec": 3.3333333333333335,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          644.0,
+          545.0
+        ],
+        "bev_m": [
+          4.023025647660057,
+          10.760603976638777
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          534.0,
+          393.0
+        ],
+        "bev_m": [
+          2.8202324590448735,
+          4.2243424489985335
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 105,
+      "timestamp_sec": 3.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          655.0,
+          540.0
+        ],
+        "bev_m": [
+          4.120703885227382,
+          10.587892319332521
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          539.0,
+          392.0
+        ],
+        "bev_m": [
+          2.8732681379213005,
+          4.171354997913788
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 110,
+      "timestamp_sec": 3.6666666666666665,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          644.0,
+          541.0
+        ],
+        "bev_m": [
+          4.023108410826783,
+          10.62192198600735
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          533.0,
+          390.0
+        ],
+        "bev_m": [
+          2.803451773673245,
+          4.063117948549943
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 115,
+      "timestamp_sec": 3.8333333333333335,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          652.0,
+          541.0
+        ],
+        "bev_m": [
+          4.093979909061778,
+          10.622550826123462
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          541.0,
+          396.0
+        ],
+        "bev_m": [
+          2.9023668128352007,
+          4.38466473470684
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 120,
+      "timestamp_sec": 4.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          652.0,
+          541.0
+        ],
+        "bev_m": [
+          4.093979909061778,
+          10.622550826123462
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          538.0,
+          387.0
+        ],
+        "bev_m": [
+          2.852981024519371,
+          3.9009832138860245
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 125,
+      "timestamp_sec": 4.166666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          653.0,
+          534.0
+        ],
+        "bev_m": [
+          4.103717336835962,
+          10.376445715170295
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          534.0,
+          389.0
+        ],
+        "bev_m": [
+          2.8125461165991164,
+          4.009174572969314
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 130,
+      "timestamp_sec": 4.333333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          650.0,
+          541.0
+        ],
+        "bev_m": [
+          4.076262186102376,
+          10.62239361743957
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          532.0,
+          384.0
+        ],
+        "bev_m": [
+          2.780530517235342,
+          3.736041421441278
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 135,
+      "timestamp_sec": 4.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          624.0,
+          538.0
+        ],
+        "bev_m": [
+          3.845291969008352,
+          10.515379631173941
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          537.0,
+          397.0
+        ],
+        "bev_m": [
+          2.8605258946583096,
+          4.437081728825991
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 140,
+      "timestamp_sec": 4.666666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          615.0,
+          547.0
+        ],
+        "bev_m": [
+          3.7680490301117513,
+          10.827155152609924
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          541.0,
+          400.0
+        ],
+        "bev_m": [
+          2.9093959666298574,
+          4.595044961555526
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 145,
+      "timestamp_sec": 4.833333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          589.0,
+          559.0
+        ],
+        "bev_m": [
+          3.546592224246618,
+          11.230722307137716
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          537.0,
+          406.0
+        ],
+        "bev_m": [
+          2.8767854251091256,
+          4.905222090848501
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 150,
+      "timestamp_sec": 5.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          586.0,
+          555.0
+        ],
+        "bev_m": [
+          3.51813531482722,
+          11.096676837218384
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          542.0,
+          410.0
+        ],
+        "bev_m": [
+          2.937263256620647,
+          5.109570384433296
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 155,
+      "timestamp_sec": 5.166666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          582.0,
+          556.0
+        ],
+        "bev_m": [
+          3.483993762932548,
+          11.129953531967395
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          548.0,
+          404.0
+        ],
+        "bev_m": [
+          2.9918019032944985,
+          4.803505075702632
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 160,
+      "timestamp_sec": 5.333333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          597.0,
+          549.0
+        ],
+        "bev_m": [
+          3.6108243391520105,
+          10.894221095775103
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          574.0,
+          400.0
+        ],
+        "bev_m": [
+          3.267410463288334,
+          4.598568310741437
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 165,
+      "timestamp_sec": 5.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          620.0,
+          557.0
+        ],
+        "bev_m": [
+          3.814487845109651,
+          11.166348467172321
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          629.0,
+          395.0
+        ],
+        "bev_m": [
+          3.862862617664078,
+          4.341158807259548
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 170,
+      "timestamp_sec": 5.666666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          728.0,
+          598.0
+        ],
+        "bev_m": [
+          4.714782156408675,
+          12.477395832586948
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          652.0,
+          394.0
+        ],
+        "bev_m": [
+          4.114487297550622,
+          4.290486751148641
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 175,
+      "timestamp_sec": 5.833333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          737.0,
+          594.0
+        ],
+        "bev_m": [
+          4.792799991247718,
+          12.356648238797897
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          696.0,
+          388.0
+        ],
+        "bev_m": [
+          4.601973153732435,
+          3.972760161502362
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 180,
+      "timestamp_sec": 6.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          774.0,
+          602.0
+        ],
+        "bev_m": [
+          5.088862066530126,
+          12.60084534143401
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          721.0,
+          387.0
+        ],
+        "bev_m": [
+          4.879740916024688,
+          3.9211555012276165
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 185,
+      "timestamp_sec": 6.166666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          797.0,
+          604.0
+        ],
+        "bev_m": [
+          5.27453768611996,
+          12.662119853705452
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          744.0,
+          390.0
+        ],
+        "bev_m": [
+          5.128912326643511,
+          4.086202330329175
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 190,
+      "timestamp_sec": 6.333333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          823.0,
+          608.0
+        ],
+        "bev_m": [
+          5.48028008937923,
+          12.78239009735461
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          780.0,
+          384.0
+        ],
+        "bev_m": [
+          5.54036350825019,
+          3.763582907484256
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 195,
+      "timestamp_sec": 6.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          837.0,
+          615.0
+        ],
+        "bev_m": [
+          5.581155768099089,
+          12.98793903840923
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          792.0,
+          387.0
+        ],
+        "bev_m": [
+          5.665723486503709,
+          3.928978364865111
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 200,
+      "timestamp_sec": 6.666666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          512.0,
+          548.0
+        ],
+        "bev_m": [
+          2.863893019713481,
+          10.853438864461598
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          656.0,
+          391.0
+        ],
+        "bev_m": [
+          4.159018116653768,
+          4.130421999021748
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 205,
+      "timestamp_sec": 6.833333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          506.0,
+          548.0
+        ],
+        "bev_m": [
+          2.811197692234021,
+          10.85297335152598
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          656.0,
+          386.0
+        ],
+        "bev_m": [
+          4.160253671003701,
+          3.8594444321654806
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 210,
+      "timestamp_sec": 7.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          511.0,
+          550.0
+        ],
+        "bev_m": [
+          2.858069562294132,
+          10.92167551512091
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          656.0,
+          395.0
+        ],
+        "bev_m": [
+          4.158043934524179,
+          4.344076301777121
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 215,
+      "timestamp_sec": 7.166666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          509.0,
+          553.0
+        ],
+        "bev_m": [
+          2.8450270458803897,
+          11.02333766567134
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          651.0,
+          395.0
+        ],
+        "bev_m": [
+          4.10338284404632,
+          4.343536045932036
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 220,
+      "timestamp_sec": 7.333333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          511.0,
+          555.0
+        ],
+        "bev_m": [
+          2.8654010684444744,
+          11.090935501254796
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          657.0,
+          396.0
+        ],
+        "bev_m": [
+          4.168716943718643,
+          4.3971702046033645
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 225,
+      "timestamp_sec": 7.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          507.0,
+          555.0
+        ],
+        "bev_m": [
+          2.830584722684915,
+          11.090629262783109
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          662.0,
+          390.0
+        ],
+        "bev_m": [
+          4.22538565854506,
+          4.077233201815055
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 230,
+      "timestamp_sec": 7.666666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          511.0,
+          552.0
+        ],
+        "bev_m": [
+          2.8610134349773535,
+          10.989639701377357
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          652.0,
+          394.0
+        ],
+        "bev_m": [
+          4.114487297550622,
+          4.290486751148641
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 235,
+      "timestamp_sec": 7.833333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          515.0,
+          553.0
+        ],
+        "bev_m": [
+          2.8973847794726635,
+          11.023798763221052
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          656.0,
+          391.0
+        ],
+        "bev_m": [
+          4.159018116653768,
+          4.130421999021748
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 240,
+      "timestamp_sec": 8.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          514.0,
+          545.0
+        ],
+        "bev_m": [
+          2.877092880784547,
+          10.750461740573881
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          636.0,
+          387.0
+        ],
+        "bev_m": [
+          3.938514178199317,
+          3.9117874965179427
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 245,
+      "timestamp_sec": 8.166666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          504.0,
+          567.0
+        ],
+        "bev_m": [
+          2.8226109935008403,
+          11.48795573429521
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          629.0,
+          393.0
+        ],
+        "bev_m": [
+          3.862398652910613,
+          4.234660810498777
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 250,
+      "timestamp_sec": 8.333333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          514.0,
+          580.0
+        ],
+        "bev_m": [
+          2.9260031681008605,
+          11.90605691219693
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          624.0,
+          384.0
+        ],
+        "bev_m": [
+          3.8046256582938294,
+          3.746261279717477
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 255,
+      "timestamp_sec": 8.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          475.0,
+          603.0
+        ],
+        "bev_m": [
+          2.636027535555322,
+          12.609750708130319
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          615.0,
+          382.0
+        ],
+        "bev_m": [
+          3.703466268224989,
+          3.6348914491591673
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 260,
+      "timestamp_sec": 8.666666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          486.0,
+          611.0
+        ],
+        "bev_m": [
+          2.7384564428974443,
+          12.847191999308144
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          607.0,
+          373.0
+        ],
+        "bev_m": [
+          3.608255908479153,
+          3.128232448793625
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 265,
+      "timestamp_sec": 8.833333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          448.0,
+          641.0
+        ],
+        "bev_m": [
+          2.484151188040332,
+          13.693424011509629
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          597.0,
+          375.0
+        ],
+        "bev_m": [
+          3.4966126554690344,
+          3.240791568252359
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 270,
+      "timestamp_sec": 9.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          477.0,
+          632.0
+        ],
+        "bev_m": [
+          2.6980816499146885,
+          13.44691492172738
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          592.0,
+          377.0
+        ],
+        "bev_m": [
+          3.4420009306861354,
+          3.353176796938214
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 275,
+      "timestamp_sec": 9.166666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          478.0,
+          633.0
+        ],
+        "bev_m": [
+          2.7075175930913287,
+          13.47483941943515
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          582.0,
+          376.0
+        ],
+        "bev_m": [
+          3.3282826012804176,
+          3.2956598468812173
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 280,
+      "timestamp_sec": 9.333333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          510.0,
+          626.0
+        ],
+        "bev_m": [
+          2.952269578424884,
+          13.280622224415485
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          584.0,
+          378.0
+        ],
+        "bev_m": [
+          3.3530030536630893,
+          3.4084720084071796
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 285,
+      "timestamp_sec": 9.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          571.0,
+          595.0
+        ],
+        "bev_m": [
+          3.4176835275914614,
+          12.375300852069762
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          575.0,
+          378.0
+        ],
+        "bev_m": [
+          3.2518294956262257,
+          3.407456929380269
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 290,
+      "timestamp_sec": 9.666666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          602.0,
+          587.0
+        ],
+        "bev_m": [
+          3.6710871190362413,
+          12.131624278600208
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          593.0,
+          378.0
+        ],
+        "bev_m": [
+          3.4541733167058157,
+          3.409487054375257
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 295,
+      "timestamp_sec": 9.833333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          651.0,
+          570.0
+        ],
+        "bev_m": [
+          4.08228841449711,
+          11.596418789090661
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          624.0,
+          389.0
+        ],
+        "bev_m": [
+          3.8062644559972743,
+          4.019047657773522
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 300,
+      "timestamp_sec": 10.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          661.0,
+          557.0
+        ],
+        "bev_m": [
+          4.170315949385194,
+          11.16947442752387
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          616.0,
+          390.0
+        ],
+        "bev_m": [
+          3.7184141320434874,
+          4.072200596874067
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 305,
+      "timestamp_sec": 10.166666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          668.0,
+          556.0
+        ],
+        "bev_m": [
+          4.231348394612512,
+          11.136523093166437
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          632.0,
+          384.0
+        ],
+        "bev_m": [
+          3.893661456282957,
+          3.747149803840357
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 310,
+      "timestamp_sec": 10.333333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          664.0,
+          552.0
+        ],
+        "bev_m": [
+          4.19756247536656,
+          11.001417533520756
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          647.0,
+          392.0
+        ],
+        "bev_m": [
+          4.059907259598773,
+          4.183113988281039
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 315,
+      "timestamp_sec": 10.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          646.0,
+          559.0
+        ],
+        "bev_m": [
+          4.040055779049625,
+          11.235052098952739
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          646.0,
+          392.0
+        ],
+        "bev_m": [
+          4.048921939281304,
+          4.183005129342011
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 320,
+      "timestamp_sec": 10.666666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          629.0,
+          555.0
+        ],
+        "bev_m": [
+          3.8923077652979234,
+          11.099967992475484
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          634.0,
+          398.0
+        ],
+        "bev_m": [
+          3.917956672879615,
+          4.500167725845155
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 325,
+      "timestamp_sec": 10.833333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          621.0,
+          558.0
+        ],
+        "bev_m": [
+          3.8234008522673513,
+          11.199831341182737
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          610.0,
+          401.0
+        ],
+        "bev_m": [
+          3.658479160466941,
+          4.654570935829494
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 330,
+      "timestamp_sec": 11.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          594.0,
+          565.0
+        ],
+        "bev_m": [
+          3.5930355413417936,
+          11.429292729717236
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          530.0,
+          422.0
+        ],
+        "bev_m": [
+          2.8312002586531904,
+          5.704785084422742
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 335,
+      "timestamp_sec": 11.166666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          546.0,
+          572.0
+        ],
+        "bev_m": [
+          3.187800492722854,
+          11.653201673940002
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          524.0,
+          424.0
+        ],
+        "bev_m": [
+          2.7720977099018937,
+          5.801458570245592
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 340,
+      "timestamp_sec": 11.333333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          552.0,
+          570.0
+        ],
+        "bev_m": [
+          3.2369866227138897,
+          11.589050988245456
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          532.0,
+          419.0
+        ],
+        "bev_m": [
+          2.8468164281132977,
+          5.55794496851286
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 345,
+      "timestamp_sec": 11.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          538.0,
+          550.0
+        ],
+        "bev_m": [
+          3.0945789856593917,
+          10.92376225085248
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          560.0,
+          410.0
+        ],
+        "bev_m": [
+          3.129490151590365,
+          5.111446248499646
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 350,
+      "timestamp_sec": 11.666666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          495.0,
+          526.0
+        ],
+        "bev_m": [
+          2.6769050521343494,
+          10.076709798588476
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          564.0,
+          398.0
+        ],
+        "bev_m": [
+          3.156218711284603,
+          4.492658338522098
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 355,
+      "timestamp_sec": 11.833333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          474.0,
+          518.0
+        ],
+        "bev_m": [
+          2.470792186859951,
+          9.78168465433827
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          569.0,
+          407.0
+        ],
+        "bev_m": [
+          3.2219110103090665,
+          4.959778403262982
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 360,
+      "timestamp_sec": 12.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          482.0,
+          515.0
+        ],
+        "bev_m": [
+          2.537979674137873,
+          9.670722971999217
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          579.0,
+          395.0
+        ],
+        "bev_m": [
+          3.3161564678349724,
+          4.335755307431658
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 365,
+      "timestamp_sec": 12.166666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          483.0,
+          519.0
+        ],
+        "bev_m": [
+          2.554964213179485,
+          9.819432594309614
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          564.0,
+          397.0
+        ],
+        "bev_m": [
+          3.1548587881156274,
+          4.43998582452804
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 370,
+      "timestamp_sec": 12.333333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          506.0,
+          527.0
+        ],
+        "bev_m": [
+          2.777961456925758,
+          10.113824267484189
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          577.0,
+          386.0
+        ],
+        "bev_m": [
+          3.2838496711565996,
+          3.850713910524443
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 375,
+      "timestamp_sec": 12.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          537.0,
+          538.0
+        ],
+        "bev_m": [
+          3.0713994180849267,
+          10.508499836287312
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          597.0,
+          380.0
+        ],
+        "bev_m": [
+          3.500805774810295,
+          3.5217763356945313
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 380,
+      "timestamp_sec": 12.666666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          594.0,
+          549.0
+        ],
+        "bev_m": [
+          3.5845169892497073,
+          10.89398884019215
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          636.0,
+          378.0
+        ],
+        "bev_m": [
+          3.9374968772074697,
+          3.414336262201852
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 385,
+      "timestamp_sec": 12.833333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          632.0,
+          560.0
+        ],
+        "bev_m": [
+          3.9189733351174354,
+          11.267224454569714
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          670.0,
+          368.0
+        ],
+        "bev_m": [
+          4.324842863604356,
+          2.8479483923724764
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 390,
+      "timestamp_sec": 13.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          644.0,
+          568.0
+        ],
+        "bev_m": [
+          4.022565885787172,
+          11.531003349580589
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          684.0,
+          366.0
+        ],
+        "bev_m": [
+          4.48641063263748,
+          2.733231279677007
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 395,
+      "timestamp_sec": 13.166666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          656.0,
+          565.0
+        ],
+        "bev_m": [
+          4.1257168162936795,
+          11.433949638438012
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          701.0,
+          360.0
+        ],
+        "bev_m": [
+          4.688161355042552,
+          2.3814874542639974
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 400,
+      "timestamp_sec": 13.333333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          675.0,
+          564.0
+        ],
+        "bev_m": [
+          4.289295065954922,
+          11.402564531874706
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          752.0,
+          354.0
+        ],
+        "bev_m": [
+          5.2917752879762165,
+          2.0266043971195256
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 405,
+      "timestamp_sec": 13.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          689.0,
+          555.0
+        ],
+        "bev_m": [
+          4.414333545105944,
+          11.104559639688942
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          738.0,
+          351.0
+        ],
+        "bev_m": [
+          5.133812513863674,
+          1.8416568307118706
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 410,
+      "timestamp_sec": 13.666666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          706.0,
+          554.0
+        ],
+        "bev_m": [
+          4.5629340199579795,
+          11.072209761177467
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          712.0,
+          351.0
+        ],
+        "bev_m": [
+          4.82808706491668,
+          1.8385114715146207
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 415,
+      "timestamp_sec": 13.833333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          716.0,
+          557.0
+        ],
+        "bev_m": [
+          4.647582322798637,
+          11.173667226638086
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          714.0,
+          362.0
+        ],
+        "bev_m": [
+          4.835882998908284,
+          2.501720057460314
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 420,
+      "timestamp_sec": 14.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          729.0,
+          549.0
+        ],
+        "bev_m": [
+          4.768127209048583,
+          10.904438394503368
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          682.0,
+          368.0
+        ],
+        "bev_m": [
+          4.461953253184771,
+          2.8493366144366323
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 425,
+      "timestamp_sec": 14.166666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          734.0,
+          561.0
+        ],
+        "bev_m": [
+          4.7997282508255275,
+          11.308093645517802
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          670.0,
+          380.0
+        ],
+        "bev_m": [
+          4.318579819685705,
+          3.529966381997545
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 430,
+      "timestamp_sec": 14.333333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          742.0,
+          552.0
+        ],
+        "bev_m": [
+          4.8787191507268775,
+          11.007419968705193
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          665.0,
+          381.0
+        ],
+        "bev_m": [
+          4.262155810975068,
+          3.5850301074835467
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 485,
+      "timestamp_sec": 16.166666666666668,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          648.0,
+          568.0
+        ],
+        "bev_m": [
+          4.056801035113299,
+          11.531302106864787
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          644.0,
+          372.0
+        ],
+        "bev_m": [
+          4.027612090069884,
+          3.075337831386404
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 490,
+      "timestamp_sec": 16.333333333333332,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          656.0,
+          577.0
+        ],
+        "bev_m": [
+          4.123950311631552,
+          11.821373417254371
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          637.0,
+          359.0
+        ],
+        "bev_m": [
+          3.9468494420068496,
+          2.314251261770717
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 495,
+      "timestamp_sec": 16.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          644.0,
+          580.0
+        ],
+        "bev_m": [
+          4.022336390791904,
+          11.915556334232415
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          669.0,
+          360.0
+        ],
+        "bev_m": [
+          4.317578674652735,
+          2.3777073118660517
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 500,
+      "timestamp_sec": 16.666666666666668,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          656.0,
+          593.0
+        ],
+        "bev_m": [
+          4.121675223788636,
+          12.320337925041246
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          718.0,
+          354.0
+        ],
+        "bev_m": [
+          4.894052891243113,
+          2.0225242956690095
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 505,
+      "timestamp_sec": 16.833333333333332,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          669.0,
+          596.0
+        ],
+        "bev_m": [
+          4.228740721827181,
+          12.412661318201026
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          769.0,
+          349.0
+        ],
+        "bev_m": [
+          5.503452654226698,
+          1.7221913657390682
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 510,
+      "timestamp_sec": 17.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          680.0,
+          595.0
+        ],
+        "bev_m": [
+          4.320063775667669,
+          12.383052189409344
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          770.0,
+          347.0
+        ],
+        "bev_m": [
+          5.52048749194906,
+          1.5982425363357955
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 515,
+      "timestamp_sec": 17.166666666666668,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          682.0,
+          599.0
+        ],
+        "bev_m": [
+          4.335026515126648,
+          12.50431236603488
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          758.0,
+          345.0
+        ],
+        "bev_m": [
+          5.38320360026754,
+          1.4718321501616591
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 520,
+      "timestamp_sec": 17.333333333333332,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          674.0,
+          599.0
+        ],
+        "bev_m": [
+          4.269126003598225,
+          12.503747573649818
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          742.0,
+          354.0
+        ],
+        "bev_m": [
+          5.174803399769075,
+          2.0254044215218125
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 620,
+      "timestamp_sec": 20.666666666666668,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          700.0,
+          606.0
+        ],
+        "bev_m": [
+          4.479304660459508,
+          12.714731078975742
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          692.0,
+          388.0
+        ],
+        "bev_m": [
+          4.5577543760898696,
+          3.972320440220416
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 625,
+      "timestamp_sec": 20.833333333333332,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          719.0,
+          629.0
+        ],
+        "bev_m": [
+          4.617672020534943,
+          13.379172012545865
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          680.0,
+          387.0
+        ],
+        "bev_m": [
+          4.425773040117037,
+          3.916637171022325
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 630,
+      "timestamp_sec": 21.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          735.0,
+          642.0
+        ],
+        "bev_m": [
+          4.733835014445656,
+          13.739531634721434
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          669.0,
+          384.0
+        ],
+        "bev_m": [
+          4.305418827102371,
+          3.7512588966435945
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 635,
+      "timestamp_sec": 21.166666666666668,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          758.0,
+          649.0
+        ],
+        "bev_m": [
+          4.906682088640879,
+          13.930076776430473
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          659.0,
+          376.0
+        ],
+        "bev_m": [
+          4.196612562172202,
+          3.3043875740233424
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 805,
+      "timestamp_sec": 26.833333333333332,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          533.0,
+          541.0
+        ],
+        "bev_m": [
+          3.0395994719879775,
+          10.613195348491569
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          592.0,
+          379.0
+        ],
+        "bev_m": [
+          3.4438606821804276,
+          3.465386801880155
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 810,
+      "timestamp_sec": 27.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          555.0,
+          556.0
+        ],
+        "bev_m": [
+          3.24932207717427,
+          11.127890669256818
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          569.0,
+          373.0
+        ],
+        "bev_m": [
+          3.177541858489229,
+          3.1238914685116796
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 815,
+      "timestamp_sec": 27.166666666666668,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          562.0,
+          564.0
+        ],
+        "bev_m": [
+          3.3171982838352854,
+          11.39406094520619
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          570.0,
+          376.0
+        ],
+        "bev_m": [
+          3.1929365873831013,
+          3.2942994618521713
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 1945,
+      "timestamp_sec": 64.83333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          554.0,
+          617.0
+        ],
+        "bev_m": [
+          3.2959171206407185,
+          13.026409164812316
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          614.0,
+          385.0
+        ],
+        "bev_m": [
+          3.693838568663583,
+          3.8000662241157963
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 1950,
+      "timestamp_sec": 65.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          491.0,
+          630.0
+        ],
+        "bev_m": [
+          2.8062507819933296,
+          13.39194149830602
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          616.0,
+          380.0
+        ],
+        "bev_m": [
+          3.713671800646314,
+          3.523908199158357
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 1955,
+      "timestamp_sec": 65.16666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          487.0,
+          634.0
+        ],
+        "bev_m": [
+          2.780190381063995,
+          13.503230946212495
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          609.0,
+          378.0
+        ],
+        "bev_m": [
+          3.6340234268275875,
+          3.4112914989190157
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2150,
+      "timestamp_sec": 71.66666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          580.0,
+          571.0
+        ],
+        "bev_m": [
+          3.4767492223990932,
+          11.623469372380203
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          656.0,
+          405.0
+        ],
+        "bev_m": [
+          4.15566227736404,
+          4.866413228821854
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2155,
+      "timestamp_sec": 71.83333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          577.0,
+          583.0
+        ],
+        "bev_m": [
+          3.459383279218679,
+          12.005049330799729
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          633.0,
+          391.0
+        ],
+        "bev_m": [
+          3.90594629006964,
+          4.12791199928808
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2160,
+      "timestamp_sec": 72.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          570.0,
+          589.0
+        ],
+        "bev_m": [
+          3.405017857575582,
+          12.1912451771327
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          628.0,
+          397.0
+        ],
+        "bev_m": [
+          3.8524253814375617,
+          4.446868508015311
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2165,
+      "timestamp_sec": 72.16666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          527.0,
+          605.0
+        ],
+        "bev_m": [
+          3.0647864632631596,
+          12.672980875466564
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          628.0,
+          391.0
+        ],
+        "bev_m": [
+          3.850927947088894,
+          4.127366320110386
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2170,
+      "timestamp_sec": 72.33333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          478.0,
+          652.0
+        ],
+        "bev_m": [
+          2.735557995174981,
+          13.9921159697192
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          612.0,
+          384.0
+        ],
+        "bev_m": [
+          3.6710671759739046,
+          3.744928445778354
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2175,
+      "timestamp_sec": 72.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          439.0,
+          671.0
+        ],
+        "bev_m": [
+          2.466696155291143,
+          14.485102563322744
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          616.0,
+          377.0
+        ],
+        "bev_m": [
+          3.71221856813884,
+          3.3558903469189745
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2180,
+      "timestamp_sec": 72.66666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          433.0,
+          664.0
+        ],
+        "bev_m": [
+          2.408760720475916,
+          14.304623732031992
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          627.0,
+          372.0
+        ],
+        "bev_m": [
+          3.8346369290589104,
+          3.0733911439603956
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2185,
+      "timestamp_sec": 72.83333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          482.0,
+          652.0
+        ],
+        "bev_m": [
+          2.7665409435947055,
+          13.992374018251644
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          656.0,
+          378.0
+        ],
+        "bev_m": [
+          4.162272911688646,
+          3.4165914506402224
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2470,
+      "timestamp_sec": 82.33333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          771.0,
+          550.0
+        ],
+        "bev_m": [
+          5.134819843141133,
+          10.941763408851784
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          701.0,
+          379.0
+        ],
+        "bev_m": [
+          4.666872280495612,
+          3.4776463099004418
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2475,
+      "timestamp_sec": 82.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          715.0,
+          572.0
+        ],
+        "bev_m": [
+          4.62707157130051,
+          11.665731656851811
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          671.0,
+          374.0
+        ],
+        "bev_m": [
+          4.332992544266955,
+          3.1924655539691607
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2480,
+      "timestamp_sec": 82.66666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          693.0,
+          573.0
+        ],
+        "bev_m": [
+          4.439209010283611,
+          11.69625856772461
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          630.0,
+          374.0
+        ],
+        "bev_m": [
+          3.8691514861209715,
+          3.187794951763026
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2485,
+      "timestamp_sec": 82.83333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          659.0,
+          580.0
+        ],
+        "bev_m": [
+          4.148811482358532,
+          11.91665220567633
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          564.0,
+          375.0
+        ],
+        "bev_m": [
+          3.123800605349416,
+          3.237040979037616
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2490,
+      "timestamp_sec": 83.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          629.0,
+          592.0
+        ],
+        "bev_m": [
+          3.8974825912375852,
+          12.287792265860208
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          551.0,
+          363.0
+        ],
+        "bev_m": [
+          2.9560293125825634,
+          2.541660284760882
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2675,
+      "timestamp_sec": 89.16666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          748.0,
+          617.0
+        ],
+        "bev_m": [
+          4.860106151193977,
+          13.039681172065528
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          683.0,
+          396.0
+        ],
+        "bev_m": [
+          4.452483230042557,
+          4.399972455469637
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2680,
+      "timestamp_sec": 89.33333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          776.0,
+          623.0
+        ],
+        "bev_m": [
+          5.078203103955461,
+          13.213495852554013
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          688.0,
+          390.0
+        ],
+        "bev_m": [
+          4.511898183358146,
+          4.080077354341687
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2685,
+      "timestamp_sec": 89.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          814.0,
+          636.0
+        ],
+        "bev_m": [
+          5.361650459441511,
+          13.580279156122371
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          678.0,
+          381.0
+        ],
+        "bev_m": [
+          4.4075280762897115,
+          3.586484715880651
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2690,
+      "timestamp_sec": 89.66666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          838.0,
+          646.0
+        ],
+        "bev_m": [
+          5.533179908094243,
+          13.854639477126266
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          679.0,
+          376.0
+        ],
+        "bev_m": [
+          4.422113103837377,
+          3.3066541170273775
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 2695,
+      "timestamp_sec": 89.83333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          926.0,
+          658.0
+        ],
+        "bev_m": [
+          6.188871136697489,
+          14.179462370271567
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          688.0,
+          383.0
+        ],
+        "bev_m": [
+          4.517673750105126,
+          3.6982943318138832
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3045,
+      "timestamp_sec": 101.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          577.0,
+          569.0
+        ],
+        "bev_m": [
+          3.4497705845930193,
+          11.558495892197882
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          607.0,
+          373.0
+        ],
+        "bev_m": [
+          3.608255908479153,
+          3.128232448793625
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3050,
+      "timestamp_sec": 101.66666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          601.0,
+          582.0
+        ],
+        "bev_m": [
+          3.660602813944822,
+          11.975411456918048
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          606.0,
+          363.0
+        ],
+        "bev_m": [
+          3.5899902570766336,
+          2.548108881271558
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3055,
+      "timestamp_sec": 101.83333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          607.0,
+          583.0
+        ],
+        "bev_m": [
+          3.711439233044625,
+          12.007229496778692
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          578.0,
+          359.0
+        ],
+        "bev_m": [
+          3.262227183883911,
+          2.3072611706362367
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3060,
+      "timestamp_sec": 102.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          612.0,
+          571.0
+        ],
+        "bev_m": [
+          3.7496405303835627,
+          11.625846521579604
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          550.0,
+          354.0
+        ],
+        "bev_m": [
+          2.9280884476570628,
+          2.0023561219784543
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3495,
+      "timestamp_sec": 116.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          637.0,
+          612.0
+        ],
+        "bev_m": [
+          3.9649794284068545,
+          12.886881745631282
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          628.0,
+          392.0
+        ],
+        "bev_m": [
+          3.851179529721058,
+          4.181045602602383
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3500,
+      "timestamp_sec": 116.66666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          611.0,
+          618.0
+        ],
+        "bev_m": [
+          3.75587720285091,
+          13.059147950574282
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          628.0,
+          395.0
+        ],
+        "bev_m": [
+          3.851929437570297,
+          4.341050746582393
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3505,
+      "timestamp_sec": 116.83333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          569.0,
+          622.0
+        ],
+        "bev_m": [
+          3.4203566939865677,
+          13.170975214071268
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          620.0,
+          376.0
+        ],
+        "bev_m": [
+          3.7568394123091964,
+          3.299967341819796
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3510,
+      "timestamp_sec": 117.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          510.0,
+          636.0
+        ],
+        "bev_m": [
+          2.964469449984072,
+          13.560146293201242
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          612.0,
+          376.0
+        ],
+        "bev_m": [
+          3.666621839041707,
+          3.29906055016413
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3515,
+      "timestamp_sec": 117.16666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          487.0,
+          652.0
+        ],
+        "bev_m": [
+          2.805269194612237,
+          13.992696575298307
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          603.0,
+          372.0
+        ],
+        "bev_m": [
+          3.562180996314405,
+          3.0706426734544654
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3800,
+      "timestamp_sec": 126.66666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          627.0,
+          592.0
+        ],
+        "bev_m": [
+          3.880864744712146,
+          12.287649275458952
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          561.0,
+          403.0
+        ],
+        "bev_m": [
+          3.130562128237372,
+          4.753201408917595
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3805,
+      "timestamp_sec": 126.83333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          603.0,
+          601.0
+        ],
+        "bev_m": [
+          3.684976018870874,
+          12.558875355421433
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          584.0,
+          398.0
+        ],
+        "bev_m": [
+          3.3738771898157647,
+          4.494804065664297
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3810,
+      "timestamp_sec": 127.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          573.0,
+          603.0
+        ],
+        "bev_m": [
+          3.439753586234771,
+          12.61662342351211
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          601.0,
+          387.0
+        ],
+        "bev_m": [
+          3.5508673112938176,
+          3.907929257552852
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3815,
+      "timestamp_sec": 127.16666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          492.0,
+          634.0
+        ],
+        "bev_m": [
+          2.81972644385998,
+          13.5035633444168
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          596.0,
+          377.0
+        ],
+        "bev_m": [
+          3.4870388359761737,
+          3.3536290716608628
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 3820,
+      "timestamp_sec": 127.33333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          441.0,
+          651.0
+        ],
+        "bev_m": [
+          2.447179540180514,
+          13.963057009339193
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          600.0,
+          378.0
+        ],
+        "bev_m": [
+          3.5328590211547817,
+          3.4102765117182003
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4025,
+      "timestamp_sec": 134.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          693.0,
+          605.0
+        ],
+        "bev_m": [
+          4.422625727879883,
+          12.684578832978339
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          659.0,
+          401.0
+        ],
+        "bev_m": [
+          4.189089613646862,
+          4.659788409382786
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4030,
+      "timestamp_sec": 134.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          709.0,
+          613.0
+        ],
+        "bev_m": [
+          4.548278283362685,
+          12.921020749839542
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          684.0,
+          393.0
+        ],
+        "bev_m": [
+          4.465598254332315,
+          4.2406330168329545
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4035,
+      "timestamp_sec": 134.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          739.0,
+          635.0
+        ],
+        "bev_m": [
+          4.771296162523721,
+          13.547678108287107
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          682.0,
+          387.0
+        ],
+        "bev_m": [
+          4.447919354077697,
+          3.916857592696665
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4040,
+      "timestamp_sec": 134.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          752.0,
+          645.0
+        ],
+        "bev_m": [
+          4.863985135856455,
+          13.822034843570753
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          668.0,
+          382.0
+        ],
+        "bev_m": [
+          4.295231354081248,
+          3.6408074236704984
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4045,
+      "timestamp_sec": 134.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          774.0,
+          653.0
+        ],
+        "bev_m": [
+          5.026304924999977,
+          14.037780609138359
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          659.0,
+          371.0
+        ],
+        "bev_m": [
+          4.19819240813715,
+          3.019748574644641
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4050,
+      "timestamp_sec": 135.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          791.0,
+          635.0
+        ],
+        "bev_m": [
+          5.181707509432002,
+          13.55112679809467
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          652.0,
+          370.0
+        ],
+        "bev_m": [
+          4.118791609994514,
+          2.961444674032235
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4055,
+      "timestamp_sec": 135.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          794.0,
+          646.0
+        ],
+        "bev_m": [
+          5.190318155117688,
+          13.851774999382553
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          628.0,
+          373.0
+        ],
+        "bev_m": [
+          3.8462564752439787,
+          3.1306311533806763
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4165,
+      "timestamp_sec": 138.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          624.0,
+          635.0
+        ],
+        "bev_m": [
+          3.8634630455853753,
+          13.540049579395458
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          630.0,
+          387.0
+        ],
+        "bev_m": [
+          3.872063865237151,
+          3.9111261183188604
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4170,
+      "timestamp_sec": 139.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          625.0,
+          644.0
+        ],
+        "bev_m": [
+          3.872758174985907,
+          13.786669219897082
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          642.0,
+          382.0
+        ],
+        "bev_m": [
+          4.004945588131336,
+          3.637905388330112
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4175,
+      "timestamp_sec": 139.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          627.0,
+          651.0
+        ],
+        "bev_m": [
+          3.889330535458434,
+          13.975074478689207
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          639.0,
+          381.0
+        ],
+        "bev_m": [
+          3.9713908670484397,
+          3.5821206864319857
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4180,
+      "timestamp_sec": 139.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          616.0,
+          661.0
+        ],
+        "bev_m": [
+          3.8063426521359376,
+          14.238200201584656
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          632.0,
+          384.0
+        ],
+        "bev_m": [
+          3.893661456282957,
+          3.747149803840357
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4185,
+      "timestamp_sec": 139.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          605.0,
+          649.0
+        ],
+        "bev_m": [
+          3.7181314964604595,
+          13.920162331093117
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          637.0,
+          381.0
+        ],
+        "bev_m": [
+          3.9490232054554375,
+          3.5818968735313175
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4200,
+      "timestamp_sec": 140.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          582.0,
+          587.0
+        ],
+        "bev_m": [
+          3.503873874277087,
+          12.130181319833197
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          579.0,
+          382.0
+        ],
+        "bev_m": [
+          3.3014483209759917,
+          3.6308724085197857
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4205,
+      "timestamp_sec": 140.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          578.0,
+          587.0
+        ],
+        "bev_m": [
+          3.470430145180624,
+          12.129892718758738
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          533.0,
+          379.0
+        ],
+        "bev_m": [
+          2.7816626635173436,
+          3.4587489074137387
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4210,
+      "timestamp_sec": 140.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          588.0,
+          582.0
+        ],
+        "bev_m": [
+          3.5512445723876764,
+          11.974465006992654
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          518.0,
+          382.0
+        ],
+        "bev_m": [
+          2.620132457949544,
+          3.6240611799154507
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4215,
+      "timestamp_sec": 140.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          592.0,
+          579.0
+        ],
+        "bev_m": [
+          3.583325522952104,
+          11.880140343007444
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          550.0,
+          382.0
+        ],
+        "bev_m": [
+          2.9775626903112355,
+          3.6276344697136693
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4220,
+      "timestamp_sec": 140.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          598.0,
+          573.0
+        ],
+        "bev_m": [
+          3.6311936247168277,
+          11.68922834401711
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          568.0,
+          382.0
+        ],
+        "bev_m": [
+          3.1785991257468615,
+          3.629644264573676
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4225,
+      "timestamp_sec": 140.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          594.0,
+          574.0
+        ],
+        "bev_m": [
+          3.5976779932153424,
+          11.72102335693879
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          570.0,
+          385.0
+        ],
+        "bev_m": [
+          3.2048766077532713,
+          3.795190997329754
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4230,
+      "timestamp_sec": 141.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          589.0,
+          570.0
+        ],
+        "bev_m": [
+          3.5529344147122655,
+          11.591804845425878
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          587.0,
+          378.0
+        ],
+        "bev_m": [
+          3.386726840779842,
+          3.408810360736329
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4985,
+      "timestamp_sec": 166.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          577.0,
+          570.0
+        ],
+        "bev_m": [
+          3.450468381439009,
+          11.590911733245242
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          657.0,
+          402.0
+        ],
+        "bev_m": [
+          4.16717963432119,
+          4.711557323489461
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4990,
+      "timestamp_sec": 166.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          566.0,
+          581.0
+        ],
+        "bev_m": [
+          3.3653764274527127,
+          11.941399072814004
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          638.0,
+          397.0
+        ],
+        "bev_m": [
+          3.961406012622877,
+          4.4479437877059835
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 4995,
+      "timestamp_sec": 166.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          564.0,
+          599.0
+        ],
+        "bev_m": [
+          3.3628521593684613,
+          12.495980462983633
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          628.0,
+          398.0
+        ],
+        "bev_m": [
+          3.852672166434088,
+          4.499524136225351
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5000,
+      "timestamp_sec": 166.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          502.0,
+          623.0
+        ],
+        "bev_m": [
+          2.8844815214531545,
+          13.194943052405826
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          618.0,
+          387.0
+        ],
+        "bev_m": [
+          3.739158974496997,
+          3.909803319473102
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5005,
+      "timestamp_sec": 166.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          482.0,
+          640.0
+        ],
+        "bev_m": [
+          2.7494020721351897,
+          13.668311144648335
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          602.0,
+          378.0
+        ],
+        "bev_m": [
+          3.555340284915367,
+          3.410502067286123
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5010,
+      "timestamp_sec": 167.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          466.0,
+          651.0
+        ],
+        "bev_m": [
+          2.641055987993542,
+          13.96467258515401
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          588.0,
+          380.0
+        ],
+        "bev_m": [
+          3.3999694079458984,
+          3.520766454641418
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5410,
+      "timestamp_sec": 180.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          694.0,
+          601.0
+        ],
+        "bev_m": [
+          4.432846067561629,
+          12.565277646517638
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          665.0,
+          388.0
+        ],
+        "bev_m": [
+          4.259261159343289,
+          3.969352157809234
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5415,
+      "timestamp_sec": 180.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          641.0,
+          625.0
+        ],
+        "bev_m": [
+          3.997570873908762,
+          13.261150848499069
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          659.0,
+          390.0
+        ],
+        "bev_m": [
+          4.1923248202877375,
+          4.076905013486382
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5420,
+      "timestamp_sec": 180.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          593.0,
+          639.0
+        ],
+        "bev_m": [
+          3.6204878605750097,
+          13.648217702440826
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          647.0,
+          385.0
+        ],
+        "bev_m": [
+          4.060509536224896,
+          3.803722140660696
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5430,
+      "timestamp_sec": 181.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          554.0,
+          644.0
+        ],
+        "bev_m": [
+          3.3179207063998755,
+          13.782028935209807
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          615.0,
+          377.0
+        ],
+        "bev_m": [
+          3.700959969205094,
+          3.3557772870491296
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5805,
+      "timestamp_sec": 193.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          632.0,
+          615.0
+        ],
+        "bev_m": [
+          3.924717743089853,
+          12.973868874737805
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          648.0,
+          360.0
+        ],
+        "bev_m": [
+          4.074359759165924,
+          2.3752263482833875
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5810,
+      "timestamp_sec": 193.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          609.0,
+          629.0
+        ],
+        "bev_m": [
+          3.74319724915108,
+          13.371800253570271
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          641.0,
+          370.0
+        ],
+        "bev_m": [
+          3.9935132948403522,
+          2.9601785808558256
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5815,
+      "timestamp_sec": 193.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          584.0,
+          639.0
+        ],
+        "bev_m": [
+          3.549750873902092,
+          13.647624553825914
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          641.0,
+          372.0
+        ],
+        "bev_m": [
+          3.9935585210457467,
+          3.074994307099223
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5820,
+      "timestamp_sec": 194.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          515.0,
+          643.0
+        ],
+        "bev_m": [
+          3.0119682737851083,
+          13.752324275218113
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          629.0,
+          372.0
+        ],
+        "bev_m": [
+          3.8573405114445407,
+          3.0736201722877916
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 5825,
+      "timestamp_sec": 194.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          487.0,
+          642.0
+        ],
+        "bev_m": [
+          2.791464549002848,
+          13.723269972061711
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          629.0,
+          373.0
+        ],
+        "bev_m": [
+          3.8575893807227404,
+          3.130745372824462
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6075,
+      "timestamp_sec": 202.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          688.0,
+          601.0
+        ],
+        "bev_m": [
+          4.383541499072031,
+          12.564855564900117
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          602.0,
+          393.0
+        ],
+        "bev_m": [
+          3.566239612563252,
+          4.231728575642325
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6080,
+      "timestamp_sec": 202.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          705.0,
+          617.0
+        ],
+        "bev_m": [
+          4.513472401962624,
+          13.036740014990427
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          616.0,
+          388.0
+        ],
+        "bev_m": [
+          3.7174779687417807,
+          3.9639645462150246
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6085,
+      "timestamp_sec": 202.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          738.0,
+          621.0
+        ],
+        "bev_m": [
+          4.775861744626803,
+          13.153884545126154
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          637.0,
+          368.0
+        ],
+        "bev_m": [
+          3.9477580808527146,
+          2.8441304656852666
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6090,
+      "timestamp_sec": 203.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          826.0,
+          650.0
+        ],
+        "bev_m": [
+          5.4331565641624495,
+          13.961234242628047
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          651.0,
+          371.0
+        ],
+        "bev_m": [
+          4.10723564512399,
+          3.018830185369729
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6155,
+      "timestamp_sec": 205.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          780.0,
+          547.0
+        ],
+        "bev_m": [
+          5.218265349171767,
+          10.839974430048164
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          723.0,
+          384.0
+        ],
+        "bev_m": [
+          4.906264064564768,
+          3.757254973498767
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6160,
+      "timestamp_sec": 205.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          738.0,
+          574.0
+        ],
+        "bev_m": [
+          4.8208649534597265,
+          11.731659507636477
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          734.0,
+          379.0
+        ],
+        "bev_m": [
+          5.037046896807686,
+          3.4813569522883285
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6165,
+      "timestamp_sec": 205.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          725.0,
+          587.0
+        ],
+        "bev_m": [
+          4.699250710698721,
+          12.140496767562727
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          737.0,
+          379.0
+        ],
+        "bev_m": [
+          5.070696946875524,
+          3.481694261484133
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6170,
+      "timestamp_sec": 205.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          702.0,
+          593.0
+        ],
+        "bev_m": [
+          4.503368559030176,
+          12.32362037334029
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          742.0,
+          377.0
+        ],
+        "bev_m": [
+          5.1304756167083,
+          3.3701326126094617
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6175,
+      "timestamp_sec": 205.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          683.0,
+          609.0
+        ],
+        "bev_m": [
+          4.339251563496439,
+          12.8021168967703
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          764.0,
+          357.0
+        ],
+        "bev_m": [
+          5.424839102981151,
+          2.209410219247698
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6325,
+      "timestamp_sec": 210.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          633.0,
+          587.0
+        ],
+        "bev_m": [
+          3.930249861097596,
+          12.133860711194284
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          605.0,
+          393.0
+        ],
+        "bev_m": [
+          3.5991475670199558,
+          4.23205439332123
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6330,
+      "timestamp_sec": 211.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          603.0,
+          615.0
+        ],
+        "bev_m": [
+          3.6903210238887665,
+          12.971877855361642
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          619.0,
+          395.0
+        ],
+        "bev_m": [
+          3.7535290849859084,
+          4.340078183371939
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6335,
+      "timestamp_sec": 211.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          571.0,
+          629.0
+        ],
+        "bev_m": [
+          3.4410487417323763,
+          13.369253163540447
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          615.0,
+          384.0
+        ],
+        "bev_m": [
+          3.7044573349206065,
+          3.7452616596357124
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6340,
+      "timestamp_sec": 211.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          519.0,
+          641.0
+        ],
+        "bev_m": [
+          3.0410516617948122,
+          13.698088865900733
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          623.0,
+          377.0
+        ],
+        "bev_m": [
+          3.791027618111711,
+          3.35668175453416
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6345,
+      "timestamp_sec": 211.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          518.0,
+          644.0
+        ],
+        "bev_m": [
+          3.0365567989034514,
+          13.77967579811033
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          609.0,
+          376.0
+        ],
+        "bev_m": [
+          3.632789573525588,
+          3.2987204965032833
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6750,
+      "timestamp_sec": 225.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          562.0,
+          644.0
+        ],
+        "bev_m": [
+          3.380442558566582,
+          13.782551825623043
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          623.0,
+          396.0
+        ],
+        "bev_m": [
+          3.7975988326697454,
+          4.393505336370961
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6755,
+      "timestamp_sec": 225.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          520.0,
+          642.0
+        ],
+        "bev_m": [
+          3.049995199364707,
+          13.7254344089177
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          625.0,
+          392.0
+        ],
+        "bev_m": [
+          3.8182212375470703,
+          4.18071900268408
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6760,
+      "timestamp_sec": 225.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          507.0,
+          642.0
+        ],
+        "bev_m": [
+          2.9481523599251656,
+          13.724581773476238
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          614.0,
+          384.0
+        ],
+        "bev_m": [
+          3.6933273218181055,
+          3.7451505887479026
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6810,
+      "timestamp_sec": 227.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          776.0,
+          623.0
+        ],
+        "bev_m": [
+          5.078203103955461,
+          13.213495852554013
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          720.0,
+          379.0
+        ],
+        "bev_m": [
+          4.880008508773811,
+          3.4797827943815274
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6815,
+      "timestamp_sec": 227.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          849.0,
+          638.0
+        ],
+        "bev_m": [
+          5.6337618659278945,
+          13.637651344368107
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          711.0,
+          382.0
+        ],
+        "bev_m": [
+          4.7752598211736945,
+          3.6456063485207615
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6820,
+      "timestamp_sec": 227.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          861.0,
+          637.0
+        ],
+        "bev_m": [
+          5.730110271830371,
+          13.610948495625687
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          693.0,
+          377.0
+        ],
+        "bev_m": [
+          4.579008161661484,
+          3.364594726496112
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6825,
+      "timestamp_sec": 227.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          912.0,
+          650.0
+        ],
+        "bev_m": [
+          6.100158111180074,
+          13.966795246064388
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          679.0,
+          377.0
+        ],
+        "bev_m": [
+          4.421428044751763,
+          3.363012292694827
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 6830,
+      "timestamp_sec": 227.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          957.0,
+          662.0
+        ],
+        "bev_m": [
+          6.416228562239313,
+          14.285882590210738
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          680.0,
+          379.0
+        ],
+        "bev_m": [
+          4.431283641528435,
+          3.475284761724704
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7210,
+      "timestamp_sec": 240.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          577.0,
+          569.0
+        ],
+        "bev_m": [
+          3.4497705845930193,
+          11.558495892197882
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          588.0,
+          364.0
+        ],
+        "bev_m": [
+          3.3835801307886575,
+          2.604885721081997
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7215,
+      "timestamp_sec": 240.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          587.0,
+          588.0
+        ],
+        "bev_m": [
+          3.546243005726753,
+          12.161542606584554
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          584.0,
+          359.0
+        ],
+        "bev_m": [
+          3.331856678742135,
+          2.3079720977335265
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7220,
+      "timestamp_sec": 240.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          598.0,
+          574.0
+        ],
+        "bev_m": [
+          3.6316619138738186,
+          11.721318862133964
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          560.0,
+          356.0
+        ],
+        "bev_m": [
+          3.048435515991035,
+          2.12480444569331
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7225,
+      "timestamp_sec": 240.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          612.0,
+          579.0
+        ],
+        "bev_m": [
+          3.75219045564131,
+          11.88160436985667
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          542.0,
+          351.0
+        ],
+        "bev_m": [
+          2.828370998512965,
+          1.8179380277826198
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7230,
+      "timestamp_sec": 241.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          615.0,
+          588.0
+        ],
+        "bev_m": [
+          3.780049237402209,
+          12.163559059899967
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          529.0,
+          350.0
+        ],
+        "bev_m": [
+          2.6730971218937225,
+          1.754784799489297
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7345,
+      "timestamp_sec": 244.83333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          561.0,
+          593.0
+        ],
+        "bev_m": [
+          3.33324701994731,
+          12.3135576787606
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          560.0,
+          409.0
+        ],
+        "bev_m": [
+          3.128113895012709,
+          5.060734954866388
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7350,
+      "timestamp_sec": 245.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          562.0,
+          601.0
+        ],
+        "bev_m": [
+          3.3479647314358423,
+          12.555990302906437
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          579.0,
+          407.0
+        ],
+        "bev_m": [
+          3.329199288530474,
+          4.960828020532802
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7355,
+      "timestamp_sec": 245.16666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          541.0,
+          622.0
+        ],
+        "bev_m": [
+          3.1958686126853477,
+          13.169075637754537
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          597.0,
+          390.0
+        ],
+        "bev_m": [
+          3.508988700377367,
+          4.070121672502424
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7360,
+      "timestamp_sec": 245.33333333333334,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          514.0,
+          644.0
+        ],
+        "bev_m": [
+          3.005292569415307,
+          13.779414325276273
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          597.0,
+          384.0
+        ],
+        "bev_m": [
+          3.504110997312748,
+          3.7432623227631736
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7365,
+      "timestamp_sec": 245.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          489.0,
+          642.0
+        ],
+        "bev_m": [
+          2.8071336857168077,
+          13.723401155180452
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          600.0,
+          379.0
+        ],
+        "bev_m": [
+          3.53363937739863,
+          3.4662867464396303
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7370,
+      "timestamp_sec": 245.66666666666666,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          486.0,
+          654.0
+        ],
+        "bev_m": [
+          2.8002645291902506,
+          14.045784960037425
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          598.0,
+          376.0
+        ],
+        "bev_m": [
+          3.508734780650135,
+          3.2974736013923764
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7890,
+      "timestamp_sec": 263.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          770.0,
+          622.0
+        ],
+        "bev_m": [
+          5.031384336907318,
+          13.184607429814532
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          723.0,
+          385.0
+        ],
+        "bev_m": [
+          4.904799283874801,
+          3.8121401860752293
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7895,
+      "timestamp_sec": 263.1666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          824.0,
+          626.0
+        ],
+        "bev_m": [
+          5.457238930415134,
+          13.301773006006716
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          715.0,
+          387.0
+        ],
+        "bev_m": [
+          4.813310737355393,
+          3.9204943234246192
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7900,
+      "timestamp_sec": 263.3333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          858.0,
+          640.0
+        ],
+        "bev_m": [
+          5.700626342598709,
+          13.693044939033875
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          701.0,
+          381.0
+        ],
+        "bev_m": [
+          4.664708494091124,
+          3.589058087042581
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7915,
+      "timestamp_sec": 263.8333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          844.0,
+          641.0
+        ],
+        "bev_m": [
+          5.5889702250091,
+          13.719431403136594
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          661.0,
+          381.0
+        ],
+        "bev_m": [
+          4.217424514301089,
+          3.584582521971864
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7920,
+      "timestamp_sec": 264.0,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          780.0,
+          634.0
+        ],
+        "bev_m": [
+          5.096154846971212,
+          13.522702344608058
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          641.0,
+          381.0
+        ],
+        "bev_m": [
+          3.9937583675709414,
+          3.5823444977209666
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7925,
+      "timestamp_sec": 264.1666666666667,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          756.0,
+          622.0
+        ],
+        "bev_m": [
+          4.919200527088534,
+          13.183658151318241
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          589.0,
+          378.0
+        ],
+        "bev_m": [
+          3.409209162132588,
+          3.409035926915123
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7930,
+      "timestamp_sec": 264.3333333333333,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          685.0,
+          600.0
+        ],
+        "bev_m": [
+          4.359313371161302,
+          12.534620609697763
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          546.0,
+          376.0
+        ],
+        "bev_m": [
+          2.9222268681098393,
+          3.291578513974121
+        ],
+        "action_tag": "jump",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    },
+    {
+      "frame_idx": 7935,
+      "timestamp_sec": 264.5,
+      "is_valid_scene": true,
+      "near": {
+        "image_xy": [
+          643.0,
+          597.0
+        ],
+        "bev_m": [
+          4.013764419852152,
+          12.441136768725894
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      },
+      "far": {
+        "image_xy": [
+          521.0,
+          373.0
+        ],
+        "bev_m": [
+          2.6333966347073416,
+          3.1184072645786856
+        ],
+        "action_tag": "normal",
+        "certainty_tag": "certain",
+        "is_manual": true,
+        "loss_weight": 1.0
+      }
+    }
+  ]
+}

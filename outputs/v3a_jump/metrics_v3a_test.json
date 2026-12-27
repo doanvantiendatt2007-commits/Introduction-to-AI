@@ -1,0 +1,42 @@
+{
+  "model_name": "V3a+Jump",
+  "best_epoch": 10,
+  "val_best_th": 0.1,
+  "val_mpe_cm": 35.86762875869054,
+  "val_pck_05m_pct": 82.47422680412372,
+  "fps": 13.581072128584982,
+  "overall": {
+    "n_valid": 300,
+    "n_detected": 300,
+    "n_missed": 0,
+    "missing_rate_pct": 0.0,
+    "mpe_cm": 43.54122978609905,
+    "pck_05m_pct": 75.0
+  },
+  "by_action": {
+    "normal": {
+      "n_valid": 288,
+      "n_detected": 288,
+      "n_missed": 0,
+      "missing_rate_pct": 0.0,
+      "mpe_cm": 43.10399973051191,
+      "pck_05m_pct": 76.04166666666667
+    },
+    "jump": {
+      "n_valid": 12,
+      "n_detected": 12,
+      "n_missed": 0,
+      "missing_rate_pct": 0.0,
+      "mpe_cm": 54.03475112019069,
+      "pck_05m_pct": 50.0
+    },
+    "occluded": {
+      "n_valid": 0,
+      "n_detected": 0,
+      "n_missed": 0,
+      "missing_rate_pct": 0.0,
+      "mpe_cm": null,
+      "pck_05m_pct": 0.0
+    }
+  }
+}

@@ -62,6 +62,7 @@ python tools/train_v3.py --variant v3b --epochs 15 --steps-per-epoch 35 --batch-
 | `V1 (1-Frame + SpatialMLP)` | 19.67% | 101.59 | 98.43 | 161.98 | 10.67% |
 | `V2 (3-Frame + SpatialMLP)` | 0.00% | 111.41 | 105.41 | 255.17 | 21.33% |
 | `V3b (CoordConv + CrossAttn + CamAug)` | 2.33% | 65.18 | 63.66 | 100.89 | 47.00% |
-| **`V3a (Final: CoordConv + MLP + CamAug)`** | **0.33%** | **49.19** | **47.40** | 92.12 | **69.00%** |
+| `V3a (CoordConv + MLP + CamAug)` | 0.33% | 49.19 | 47.40 | 92.12 | 69.00% |
+| **`V3a+Jump (Final: Fine-tuned w/ Jump Data)`** | **0.00%** | **43.54** | **43.10** | **54.03** | **75.00%** |
 
-Checkpoint mô hình tốt nhất (`V3a`): `outputs/v3a_full/best_v3a.pt`.
+Checkpoint mô hình tốt nhất (`V3a+Jump`): `outputs/v3a_jump/best_v3a.pt`.

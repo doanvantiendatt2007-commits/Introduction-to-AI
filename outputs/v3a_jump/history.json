@@ -1,0 +1,82 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 3.8448166029793875,
+    "val_mpe_cm": 46.80331858353838,
+    "val_pck_05m_pct": 69.58762886597938,
+    "val_missing_rate_pct": 1.5463917525773196,
+    "val_best_th": 0.1
+  },
+  {
+    "epoch": 2,
+    "train_loss": 3.4564559527805874,
+    "val_mpe_cm": 42.62021571289145,
+    "val_pck_05m_pct": 73.71134020618557,
+    "val_missing_rate_pct": 1.5463917525773196,
+    "val_best_th": 0.1
+  },
+  {
+    "epoch": 3,
+    "train_loss": 3.4681373528071813,
+    "val_mpe_cm": 42.89940777067783,
+    "val_pck_05m_pct": 70.61855670103093,
+    "val_missing_rate_pct": 2.577319587628866,
+    "val_best_th": 0.15
+  },
+  {
+    "epoch": 4,
+    "train_loss": 3.2898713861192976,
+    "val_mpe_cm": 43.805200960469904,
+    "val_pck_05m_pct": 71.1340206185567,
+    "val_missing_rate_pct": 2.0618556701030926,
+    "val_best_th": 0.1
+  },
+  {
+    "epoch": 5,
+    "train_loss": 3.065796320778983,
+    "val_mpe_cm": 44.356880501422104,
+    "val_pck_05m_pct": 72.68041237113403,
+    "val_missing_rate_pct": 0.0,
+    "val_best_th": 0.05
+  },
+  {
+    "epoch": 6,
+    "train_loss": 2.8609306403568815,
+    "val_mpe_cm": 36.69929722511375,
+    "val_pck_05m_pct": 74.74226804123711,
+    "val_missing_rate_pct": 4.123711340206185,
+    "val_best_th": 0.15
+  },
+  {
+    "epoch": 7,
+    "train_loss": 2.790644189289638,
+    "val_mpe_cm": 39.89264453286599,
+    "val_pck_05m_pct": 75.77319587628865,
+    "val_missing_rate_pct": 1.0309278350515463,
+    "val_best_th": 0.1
+  },
+  {
+    "epoch": 8,
+    "train_loss": 2.72839789049966,
+    "val_mpe_cm": 35.61159339323573,
+    "val_pck_05m_pct": 78.35051546391753,
+    "val_missing_rate_pct": 2.577319587628866,
+    "val_best_th": 0.15
+  },
+  {
+    "epoch": 9,
+    "train_loss": 2.591981751578195,
+    "val_mpe_cm": 36.254196182471965,
+    "val_pck_05m_pct": 79.89690721649484,
+    "val_missing_rate_pct": 1.5463917525773196,
+    "val_best_th": 0.1
+  },
+  {
+    "epoch": 10,
+    "train_loss": 2.501242869240897,
+    "val_mpe_cm": 35.86762875869054,
+    "val_pck_05m_pct": 82.47422680412372,
+    "val_missing_rate_pct": 1.0309278350515463,
+    "val_best_th": 0.1
+  }
+]
