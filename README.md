@@ -67,7 +67,16 @@ python tools/train_v3.py --variant v3b --epochs 15 --steps-per-epoch 35 --batch-
 
 Checkpoint mô hình tốt nhất (`V3a+Jump`): `outputs/v3a_jump/best_v3a.pt`.
 
-### 5. Suy luận 10 phút & xuất Video Demo (`< 2 phút`)
+### 5. Giao diện trực quan Desktop (Tkinter GUI — Khuyên dùng để demo)
+Chạy trực tiếp ứng dụng có giao diện (chọn clip `.mp4`, chọn model `V3a+Jump / V3a / V3b / V1 / V2`, xem video chạy song song sân 2D & heatmap tích lũy thời gian thực và lưu ảnh kết quả):
+```bash
+python app_gui.py
+```
+- **Box bên trái:** Phát video góc camera gốc.
+- **Box bên phải:** Hiển thị bản đồ sân cầu lông 2D, đuôi quỹ đạo và Heatmap cập nhật trực tiếp (hỗ trợ 4 chế độ: *Cả 2 VĐV / VĐV gần / VĐV xa / Tốc độ ép sân*).
+- **Chạy End-to-End không cần bấm 4 góc sân:** Chỉ cần chọn file `.mp4` bất kỳ từ góc quay broadcast và nhấn **▶ Chạy**.
+
+### 6. Suy luận 10 phút & xuất Video Demo (`< 2 phút`) bằng dòng lệnh
 ```bash
 python tools/run_v3a_10min_demo.py --json data/annotations/match_05.json --ckpt outputs/v3a_jump/best_v3a.pt --max-minutes 10 --demo-seconds 75 --out-dir outputs/final_v3a_10min
 ```
