@@ -66,3 +66,12 @@ python tools/train_v3.py --variant v3b --epochs 15 --steps-per-epoch 35 --batch-
 | **`V3a+Jump (Final: Fine-tuned w/ Jump Data)`** | **0.00%** | **43.54** | **43.10** | **54.03** | **75.00%** |
 
 Checkpoint mô hình tốt nhất (`V3a+Jump`): `outputs/v3a_jump/best_v3a.pt`.
+
+### 5. Suy luận 10 phút & xuất Video Demo (`< 2 phút`)
+```bash
+python tools/run_v3a_10min_demo.py --json data/annotations/match_05.json --ckpt outputs/v3a_jump/best_v3a.pt --max-minutes 10 --demo-seconds 75 --out-dir outputs/final_v3a_10min
+```
+Sản phẩm đầu ra trong `outputs/final_v3a_10min/`:
+- `demo_badminton_bev.mp4` (Video demo 75 giây song song camera gốc & sân 2D BEV thời gian thực)
+- `heatmap_10min_all.png`, `heatmap_10min_near.png`, `heatmap_10min_far.png`
+- `heatmap_10min_speed.png` (heatmap vùng di chuyển tốc độ cao) và `heatmap_10min_time_split.png` (so sánh phút 0–5 vs 5–10)

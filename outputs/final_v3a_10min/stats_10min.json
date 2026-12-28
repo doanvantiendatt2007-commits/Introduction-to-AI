@@ -1,0 +1,16 @@
+{
+  "match_id": "match_05",
+  "duration_min": 10.0,
+  "sampled_10hz": 6000,
+  "valid_court_frames": 2666,
+  "filtered_replay_closeup": 3334,
+  "valid_ratio_pct": 44.43,
+  "infer_fps_cpu": 2.87,
+  "near_points": 2607,
+  "far_points": 2547,
+  "near_distance_m": 333.5,
+  "far_distance_m": 232.9,
+  "near_avg_speed_mps": 0.11,
+  "far_avg_speed_mps": 0.07,
+  "demo_video_duration_sec": 75.0
+}
